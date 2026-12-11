@@ -4,14 +4,12 @@ DEM болон газрын бүрхэвчийг нүд бүрээр нь дав
 
 Python хувилбар RLE, дөрвөлжин мод, саарал өнгө, контраст ба дахин ангиллыг шалгана. RLE жишээнд 16 элемент 12 болно. Утга бүр өөр бол 16 элемент 32 болж өснө. 8 битээр 256 түвшин, 24 битийн RGB-ээр 16,777,216 өнгө дүрсэлнэ. QGIS дээр гурван өнгөний дүрслэл болон тооцооны GeoTIFF давхаргуудыг харуулна.
 
-**Ажиллуулах**
+## Үр дүнгийн зураг
 
-1. Энэ хавтсанд PowerShell нээгээд `py -3 raster_algorithms.py` командыг ажиллуулна.
-2. QGIS 3 → Plugins → Python Console хэсэгт доорх командыг оруулаад энэ хавтасны `qgis_raster.py` файлыг сонгоно.
+**Растерийн шахалт ба ойн талбай**
 
-```python
-from qgis.PyQt.QtWidgets import QFileDialog
-import runpy
-script = QFileDialog.getOpenFileName(None, "QGIS скрипт сонгох", "", "*.py")[0]
-if script: runpy.run_path(script, run_name="__main__")
-```
+![Растерийн шахалт ба ойн талбай](screenshots/python.png)
+
+**60–100 м өндөрт байгаа ойн нүднүүд**
+
+![60–100 м өндөрт байгаа ойн нүднүүд](screenshots/qgis.png)
